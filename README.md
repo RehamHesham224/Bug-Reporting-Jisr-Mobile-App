@@ -77,6 +77,13 @@ Full steps to reproduce, expected and actual results are in the [Excel report](J
 
 ---
 
+## 🔗 More QA projects
+
+- [Manual Testing – EspoCRM](https://github.com/RehamHesham224/Manual-Testing-EspoCRM-QA-Project): full test cycle for a CRM, with a test plan, 195 scenarios, 33 test cases, a bug report and a summary report
+- [SauceDemo Selenium Automation](https://github.com/RehamHesham224/saucedemo-selenium-automation): UI test automation with Selenium
+
+---
+
 ## ℹ️ Disclaimer
 
 Independent testing as an end user of the Jisr iOS app in September 2025, for portfolio purposes.
