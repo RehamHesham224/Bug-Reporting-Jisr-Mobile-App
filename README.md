@@ -80,6 +80,7 @@ Full steps to reproduce, expected and actual results are in the [Excel report](J
 ## 🔗 More QA projects
 
 - [Manual Testing – EspoCRM](https://github.com/RehamHesham224/Manual-Testing-EspoCRM-QA-Project): full test cycle for a CRM, with a test plan, 195 scenarios, 33 test cases, a bug report and a summary report
+- [Bug Reporting – Udemy Website](https://github.com/RehamHesham224/Udemy-Website-Bug-Report): Arabic (RTL) localization and network bugs in the Udemy video player
 - [SauceDemo Selenium Automation](https://github.com/RehamHesham224/saucedemo-selenium-automation): UI test automation with Selenium
 
 ---
